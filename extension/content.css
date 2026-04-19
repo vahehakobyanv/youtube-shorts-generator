@@ -1,0 +1,131 @@
+#ysg-button {
+  position: fixed;
+  top: 72px;
+  right: 24px;
+  z-index: 2147483646;
+  padding: 10px 16px;
+  background: #6366f1;
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  font: 600 14px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+#ysg-button:hover { background: #4f46e5; }
+#ysg-button:disabled { opacity: 0.6; cursor: not-allowed; }
+
+#ysg-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font: 14px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+#ysg-overlay.hidden { display: none; }
+
+#ysg-panel {
+  width: 440px;
+  max-width: calc(100vw - 32px);
+  background: #1e293b;
+  color: #f1f5f9;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+#ysg-panel h2 {
+  margin: 0 0 4px;
+  font-size: 18px;
+}
+
+#ysg-panel .ysg-sub {
+  margin: 0 0 16px;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+#ysg-panel label {
+  display: block;
+  margin: 12px 0 6px;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+#ysg-panel input[type="text"] {
+  width: 100%;
+  padding: 10px 12px;
+  background: #0f172a;
+  color: #f1f5f9;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  font: inherit;
+  box-sizing: border-box;
+}
+
+#ysg-panel input[type="text"]:focus { outline: none; border-color: #6366f1; }
+
+#ysg-panel .ysg-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 14px 0 4px;
+  font-size: 13px;
+}
+
+#ysg-panel .ysg-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+#ysg-panel button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  font: 600 14px/1 inherit;
+  cursor: pointer;
+}
+
+#ysg-panel .ysg-cancel {
+  background: #334155;
+  color: #f1f5f9;
+}
+#ysg-panel .ysg-cancel:hover { background: #475569; }
+
+#ysg-panel .ysg-submit {
+  background: #6366f1;
+  color: #fff;
+}
+#ysg-panel .ysg-submit:hover:not(:disabled) { background: #4f46e5; }
+#ysg-panel .ysg-submit:disabled { opacity: 0.6; cursor: not-allowed; }
+
+#ysg-status {
+  margin-top: 12px;
+  font-size: 12px;
+  color: #94a3b8;
+  min-height: 16px;
+}
+
+#ysg-result {
+  margin-top: 12px;
+  padding: 12px;
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  font: 11px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+  white-space: pre-wrap;
+  word-break: break-all;
+  max-height: 200px;
+  overflow: auto;
+}
+
+#ysg-result.hidden { display: none; }
+#ysg-result.success { border-color: #10b981; }
+#ysg-result.error { border-color: #ef4444; }

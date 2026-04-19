@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Project artifacts — never commit generated media or databases
+data/
+temp/
+outputs/
+downloads/
+subtitles/
+*.db
+*.db-journal
+*.srt
+*.mp4
+*.mov
+*.m4a
+*.webm
+
+# Static ffmpeg binaries we downloaded into the venv
+.venv/bin/ffmpeg
+.venv/bin/ffprobe
+
+# Secrets
+.env
+.env.local
+.env.*.local
+
+# Claude Code local metadata
+.claude/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local scratch
+/tmp/
+*.log
